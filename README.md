@@ -1,2 +1,0 @@
-# secureVic
-Vic personal repository
